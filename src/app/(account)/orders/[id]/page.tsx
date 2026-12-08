@@ -52,7 +52,7 @@ export default async function OrderDetailPage({
                 <li key={`${item.product}-${idx}`} className="py-3 flex items-center gap-4">
                   <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-xl bg-slate-100">
                     <Image
-                      src={item.image || "/images/logo.webp"}
+                      src={item.image || "/images/logo.svg"}
                       alt={item.name}
                       fill
                       sizes="64px"

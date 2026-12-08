@@ -17,7 +17,7 @@ export default function ProductCard({ product }: { product: ProductDTO }) {
   const [adding, setAdding] = useState(false);
 
   const isWishlisted = wishlistHydrated && wishlistIds.includes(product._id);
-  const imageSrc = product.images[0] || "/images/logo.webp";
+  const imageSrc = product.images[0] || "/images/logo.svg";
   const defaultVariant = product.variants[0] || "Standard";
 
   async function handleQuickAdd() {

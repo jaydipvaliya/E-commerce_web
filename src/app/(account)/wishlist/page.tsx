@@ -71,7 +71,7 @@ export default function WishlistPage() {
                 className="relative h-20 w-20 shrink-0 overflow-hidden rounded-xl bg-slate-100"
               >
                 <Image
-                  src={product.images[0] || "/images/logo.webp"}
+                  src={product.images[0] || "/images/logo.svg"}
                   alt={product.name}
                   fill
                   sizes="80px"

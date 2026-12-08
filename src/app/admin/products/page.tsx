@@ -91,7 +91,7 @@ export default async function AdminProductsPage({
                     <div className="flex items-center gap-3">
                       <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-lg bg-slate-100">
                         <Image
-                          src={product.images[0] || "/images/logo.webp"}
+                          src={product.images[0] || "/images/logo.svg"}
                           alt={product.name}
                           fill
                           sizes="40px"

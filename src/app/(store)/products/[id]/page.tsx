@@ -31,7 +31,7 @@ export default async function ProductDetailPage({
     notFound();
   }
 
-  const mainImage = product.images[0] || "/images/logo.webp";
+  const mainImage = product.images[0] || "/images/logo.svg";
 
   return (
     <div className="space-y-12">

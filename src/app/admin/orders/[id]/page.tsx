@@ -51,7 +51,7 @@ export default async function AdminOrderDetailPage({
                 <li key={idx} className="py-3 flex items-center gap-4">
                   <div className="relative h-14 w-14 shrink-0 overflow-hidden rounded-xl bg-slate-100">
                     <Image
-                      src={item.image || "/images/logo.webp"}
+                      src={item.image || "/images/logo.svg"}
                       alt={item.name}
                       fill
                       sizes="56px"

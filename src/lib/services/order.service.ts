@@ -132,7 +132,7 @@ export async function createOrderFromUserCart(
       return {
         product: prod._id,
         name: prod.name,
-        image: prod.images[0] || "/images/logo.webp",
+        image: prod.images[0] || "/images/logo.svg",
         price: prod.price,
         variant: item.variant || "Standard",
         quantity: item.quantity,

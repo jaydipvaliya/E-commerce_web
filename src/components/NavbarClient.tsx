@@ -60,16 +60,16 @@ export default function NavbarClient({ storeName }: NavbarClientProps) {
     <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6">
         <div className="flex items-center gap-8">
-          <Link href="/" className="flex items-center gap-2.5">
+          <Link href="/" className="flex items-center gap-2.5 group">
             <Image
-              src="/images/logo.webp"
+              src="/images/logo.svg"
               alt={storeName}
               width={36}
               height={36}
-              className="h-9 w-9 rounded-lg object-cover"
+              className="h-9 w-9 rounded-xl shadow-sm transition group-hover:scale-105"
               priority
             />
-            <span className="text-xl font-bold tracking-tight text-slate-900">
+            <span className="text-xl font-extrabold tracking-tight text-slate-900">
               {storeName}
             </span>
           </Link>

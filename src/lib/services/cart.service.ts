@@ -64,7 +64,7 @@ async function resolveAndSanitizeCartItems(rawItems: RawCartItemInput[]): Promis
       productId: String(prod._id),
       name: prod.name,
       price: prod.price,
-      image: prod.images[0] || "/images/logo.webp",
+      image: prod.images[0] || "/images/logo.svg",
       variant,
       quantity: clampedQty,
       stock: prod.stock,

@@ -31,7 +31,7 @@ export default function ProductDetailActions({ product }: { product: ProductDTO 
         productId: product._id,
         name: product.name,
         price: product.price,
-        image: product.images[0] || "/images/logo.webp",
+        image: product.images[0] || "/images/logo.svg",
         variant: selectedVariant,
         quantity,
         stock: product.stock,
