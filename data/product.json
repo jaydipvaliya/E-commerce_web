@@ -1,0 +1,229 @@
+[
+  {
+    "name": "AeroPhone X1 Pro 5G",
+    "slug": "aerophone-x1-pro-5g",
+    "description": "Flagship 6.7-inch AMOLED 120Hz smartphone with triple 50MP OIS camera system, 5000mAh fast-charging battery, and aluminum unibody frame.",
+    "price": 49999,
+    "stock": 24,
+    "category": "electronics",
+    "subCategory": "mobile",
+    "brand": "AeroTech",
+    "images": [
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=800&q=80"
+    ],
+    "variants": ["128GB Obsidian Black", "256GB Titanium Silver"],
+    "isFeatured": true,
+    "isActive": true
+  },
+  {
+    "name": "NovaBook Air 14 Ultrabook",
+    "slug": "novabook-air-14-ultrabook",
+    "description": "Featherweight 14-inch 2.8K IPS laptop powered by a 12-core processor, 16GB LPDDR5 RAM, 512GB NVMe SSD, and 15-hour battery life.",
+    "price": 74999,
+    "stock": 14,
+    "category": "electronics",
+    "subCategory": "laptops",
+    "brand": "NovaCompute",
+    "images": [
+      "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80"
+    ],
+    "variants": ["16GB / 512GB Space Gray", "32GB / 1TB Silver"],
+    "isFeatured": true,
+    "isActive": true
+  },
+  {
+    "name": "Pulse ANC Wireless Headphones",
+    "slug": "pulse-anc-wireless-headphones",
+    "description": "Studio-grade hybrid active noise cancelling over-ear headphones with 40-hour playback, multipoint Bluetooth 5.4, and plush memory foam cushions.",
+    "price": 8999,
+    "stock": 42,
+    "category": "electronics",
+    "subCategory": "audio",
+    "brand": "SoundPulse",
+    "images": [
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=800&q=80"
+    ],
+    "variants": ["Matte Black", "Warm Sand", "Midnight Blue"],
+    "isFeatured": true,
+    "isActive": true
+  },
+  {
+    "name": "ChronoFit Watch Series 5",
+    "slug": "chronofit-watch-series-5",
+    "description": "AMOLED fitness smartwatch with built-in GPS, continuous heart rate and SpO2 tracking, 5ATM water resistance, and 10-day battery.",
+    "price": 12499,
+    "stock": 19,
+    "category": "electronics",
+    "subCategory": "wearables",
+    "brand": "AeroTech",
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
+    ],
+    "variants": ["42mm Graphite", "46mm Steel"],
+    "isFeatured": false,
+    "isActive": true
+  },
+  {
+    "name": "PixelBuds Studio Earbuds",
+    "slug": "pixelbuds-studio-earbuds",
+    "description": "Compact true wireless earbuds featuring custom 11mm dynamic drivers, transparent ambient mode, and wireless charging case.",
+    "price": 4499,
+    "stock": 4,
+    "category": "electronics",
+    "subCategory": "audio",
+    "brand": "SoundPulse",
+    "images": [
+      "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=800&q=80"
+    ],
+    "variants": ["Pearl White", "Charcoal"],
+    "isFeatured": false,
+    "isActive": true
+  },
+  {
+    "name": "Vertex Mechanical Keyboard 75%",
+    "slug": "vertex-mechanical-keyboard-75",
+    "description": "Gasket-mounted 75% wireless mechanical keyboard with hot-swappable tactile switches, PBT keycaps, and machined aluminum knob.",
+    "price": 6499,
+    "stock": 30,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "NovaCompute",
+    "images": [
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=800&q=80"
+    ],
+    "variants": ["Tactile Brown", "Linear Red"],
+    "isFeatured": false,
+    "isActive": true
+  },
+  {
+    "name": "Nordic Linen Overshirt",
+    "slug": "nordic-linen-overshirt",
+    "description": "Breathable 100% European flax linen overshirt tailored for year-round layering with corozo nut buttons and dual chest pockets.",
+    "price": 2499,
+    "stock": 35,
+    "category": "fashion",
+    "subCategory": "men",
+    "brand": "LoomCraft",
+    "images": [
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=80"
+    ],
+    "variants": ["M - Olive", "L - Olive", "XL - Navy"],
+    "isFeatured": true,
+    "isActive": true
+  },
+  {
+    "name": "Meridian Structured Trench Coat",
+    "slug": "meridian-structured-trench-coat",
+    "description": "Water-repellent organic cotton gabardine trench coat with belted waist, storm flap, and satin-lined sleeves.",
+    "price": 5999,
+    "stock": 12,
+    "category": "fashion",
+    "subCategory": "women",
+    "brand": "LoomCraft",
+    "images": [
+      "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=800&q=80"
+    ],
+    "variants": ["S - Camel", "M - Camel", "L - Charcoal"],
+    "isFeatured": true,
+    "isActive": true
+  },
+  {
+    "name": "StrideCloud Running Sneakers",
+    "slug": "stridecloud-running-sneakers",
+    "description": "Lightweight daily trainers with nitrogen-infused midsole cushioning, engineered knit upper, and high-grip carbon rubber outsole.",
+    "price": 3999,
+    "stock": 28,
+    "category": "fashion",
+    "subCategory": "footwear",
+    "brand": "StrideLab",
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80"
+    ],
+    "variants": ["UK 8 - Crimson", "UK 9 - Crimson", "UK 10 - Slate"],
+    "isFeatured": true,
+    "isActive": true
+  },
+  {
+    "name": "Heritage Canvas Weekender Bag",
+    "slug": "heritage-canvas-weekender-bag",
+    "description": "Heavyweight 18oz waxed canvas travel duffle with full-grain leather handles, padded 16-inch laptop sleeve, and detachable shoulder strap.",
+    "price": 3499,
+    "stock": 3,
+    "category": "fashion",
+    "subCategory": "accessories",
+    "brand": "StrideLab",
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80"
+    ],
+    "variants": ["Forest Green", "Cognac Tan"],
+    "isFeatured": false,
+    "isActive": true
+  },
+  {
+    "name": "Barista Pro Espresso Kettle",
+    "slug": "barista-pro-espresso-kettle",
+    "description": "Precision gooseneck electric kettle with variable PID temperature control, stainless steel body, and built-in brew stopwatch.",
+    "price": 4299,
+    "stock": 18,
+    "category": "home",
+    "subCategory": "kitchen",
+    "brand": "HearthWare",
+    "images": [
+      "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?auto=format&fit=crop&w=800&q=80"
+    ],
+    "variants": ["Matte Black 0.9L", "Brushed Steel 0.9L"],
+    "isFeatured": false,
+    "isActive": true
+  },
+  {
+    "name": "Solace Ceramic Table Lamp",
+    "slug": "solace-ceramic-table-lamp",
+    "description": "Hand-thrown stoneware lamp base paired with a warm oatmeal linen drum shade and dimmable 2700K LED bulb included.",
+    "price": 2899,
+    "stock": 15,
+    "category": "home",
+    "subCategory": "decor",
+    "brand": "HearthWare",
+    "images": [
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=80"
+    ],
+    "variants": ["Chalk White", "Terracotta"],
+    "isFeatured": true,
+    "isActive": true
+  },
+  {
+    "name": "CastIron Dutch Oven 5L",
+    "slug": "castiron-dutch-oven-5l",
+    "description": "Enameled cast iron 5-liter casserole pot built for slow simmering, sourdough baking, and oven-to-table serving.",
+    "price": 5499,
+    "stock": 9,
+    "category": "home",
+    "subCategory": "kitchen",
+    "brand": "HearthWare",
+    "images": [
+      "https://images.unsplash.com/photo-1584990347449-a2d4c2c044c9?auto=format&fit=crop&w=800&q=80"
+    ],
+    "variants": ["Sage Green", "Deep Navy"],
+    "isFeatured": false,
+    "isActive": true
+  },
+  {
+    "name": "AeroTab Pro 11 Tablet",
+    "slug": "aerotab-pro-11-tablet",
+    "description": "11-inch 2.5K IPS display tablet with magnetic stylus support, quad speakers, and all-day 8000mAh battery for study and creativity.",
+    "price": 29999,
+    "stock": 11,
+    "category": "electronics",
+    "subCategory": "mobile",
+    "brand": "AeroTech",
+    "images": [
+      "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=800&q=80"
+    ],
+    "variants": ["128GB Wi-Fi", "256GB 5G"],
+    "isFeatured": false,
+    "isActive": true
+  }
+]
