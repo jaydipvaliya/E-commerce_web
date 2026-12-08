@@ -1,5 +1,8 @@
 # ShopKart — Full-Stack Next.js E-Commerce Web App
 
+- **Live Deployment**: https://shopkart-ecomm-rho.vercel.app
+- **GitHub Repository**: https://github.com/jaydipvaliya/E-commerce_web
+
 ShopKart is a full-stack e-commerce platform built with **Next.js App Router**, **TypeScript**, **Tailwind CSS**, **MongoDB + Mongoose**, **Auth.js (NextAuth v5)**, **Zustand**, **React Hook Form**, and **Zod**. It provides both a public customer **Storefront** and a role-protected **Admin Panel**.
 
 ---
